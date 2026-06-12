@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Roomy</title>
+    <link rel="stylesheet" href="/Styles/style.css">
+    <link rel="stylesheet" href="/Styles/nav.css">
+    <link rel="stylesheet" href="/Styles/Login_Btn.css">
+    <link rel="stylesheet" href="/Styles/scrollbar.css">
+    <link rel="stylesheet" href="/Styles/Highlight.css">
+    <link rel="stylesheet" href="/Styles/scroll-up.css">
+    <link rel="stylesheet" href="/Styles/footer.css">
+    <link rel="stylesheet" href="/create/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" type="image/x-icon" href="/images/Colored_Mini_Logo_V2.png">
+   </head>
+
+
+<body>
+
+   <!-- BACK TO TOP -->
+<button class="button">
+  <svg class="svgIcon" viewBox="0 0 384 512">
+    <path
+      d="M214.6 41.4c-12.5-12.5-32.8-12.5-45.3 0l-160 160c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L160 141.2V448c0 17.7 14.3 32 32 32s32-14.3 32-32V141.2L329.4 246.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3l-160-160z"
+    ></path>
+  </svg>
+</button>
+
+   <!-- NAV BAR -->
+      <header class="header">
+         <nav class="nav container">
+            <div class="nav__data">
+               <a href="#" class="nav__logo">
+                  <img class="logo" src="/images/Black_Mini_Logo.png" alt="Roomy Logo">
+               </a>
+               
+               <div class="nav__toggle" id="nav-toggle">
+                  <i class="ri-menu-line nav__burger"></i>
+                  <i class="ri-close-line nav__close"></i>
+               </div>
+            </div>
+
+            <!--=============== NAV MENU ===============-->
+            <div class="nav__menu" id="nav-menu">
+               <ul class="nav__list">
+                  <li><a href="#" class="nav__link">Home</a></li>
+
+                  <li><a href="#" class="nav__link">About Us</a></li>
+
+                  <!--=============== DROPDOWN 1 ===============-->
+                  <li class="dropdown__item">
+                     <div class="nav__link">
+                        Community <i class="ri-arrow-down-s-line dropdown__arrow"></i>
+                     </div>
+
+                     <ul class="dropdown__menu">
+                        <li>
+                           <a href="#" class="dropdown__link">
+                              <i class="ri-pie-chart-line"></i> My Classes
+                           </a>                          
+                        </li>
+
+                        <li>
+                           <a href="#" class="dropdown__link">
+                              <i class="ri-arrow-right-circle-line"></i>Join a Class
+                           </a>
+                        </li>
+
+                        <li>
+                           <a href="#" class="dropdown__link">
+                              <i class="ri-add-circle-line"></i> Create a Class
+                           </a>
+                        </li>
+
+                        <!--=============== DROPDOWN SUBMENU ===============-->
+                        <li class="dropdown__subitem">
+                           <div class="dropdown__link">
+                              <i class="ri-save-line"></i> Saved Data <i class="ri-add-line dropdown__add"></i>
+                           </div>
+
+                           <ul class="dropdown__submenu">
+                              <li>
+                                 <a href="#" class="dropdown__sublink">
+                                    <i class="ri-file-list-line"></i> Notes & Media
+                                 </a>
+                              </li>
+      
+                              <li>
+                                 <a href="#" class="dropdown__sublink">
+                                    <i class="ri-video-on-line"></i> Study Sessions
+                                 </a>
+                              </li>
+      
+                              <li>
+                                 <a href="#" class="dropdown__sublink">
+                                    <i class="ri-message-3-line"></i> Messages
+                                 </a>
+                              </li>
+                           </ul>
+                        </li>
+                     </ul>
+                  </li>
+                  
+                  <li><a href="#" class="nav__link">Contact Us</a></li>
+
+                  <!--=============== DROPDOWN 2 ===============-->
+                  <!--
+                  <li class="dropdown__item">
+                     <div class="nav__link">
+                        Users <i class="ri-arrow-down-s-line dropdown__arrow"></i>
+                     </div>
+
+                     <ul class="dropdown__menu">
+                        <li>
+                           <a href="#" class="dropdown__link">
+                              <i class="ri-user-line"></i> Profiles
+                           </a>                          
+                        </li>
+
+                        <li>
+                           <a href="#" class="dropdown__link">
+                              <i class="ri-lock-line"></i> Accounts
+                           </a>
+                        </li>
+
+                        <li>
+                           <a href="#" class="dropdown__link">
+                              <i class="ri-message-3-line"></i> Messages
+                           </a>
+                        </li>
+                     </ul>
+                  </li>
+                  -->
+               </ul>
+            </div>
+
+            <div class="logs">
+               <!-- From Uiverse.io by sekaiking --> 
+               <button>Log in <a href="">&nbsp;</a><a class="acc_icon"><i class="ri-user-3-line"></i></a></button>
+            </div>
+         </nav>
+      </header>
+
+  <div class="card-create">
+    <!-- Header -->
+    <div class="card-header">
+      <div class="header-icon">
+        <svg width="22" height="22" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/>
+        </svg>
+      </div>
+      <h1>Create a Class</h1>
+    </div>
+ 
+    <div class="subtitle">Create your own online study space & invite others!</div>
+ 
+    <div class="card-body">
+ 
+      <!-- Step 1: Name & Description -->
+      <div class="form-section">
+        <label for="class-name">Class Name</label>
+        <input type="text" id="class-name" placeholder="Ex: Linear Algebra in Big Data Applications." />
+      </div>
+ 
+      <div class="form-section">
+        <label for="class-desc">Description</label>
+        <textarea id="class-desc" placeholder="Describe the content and objectif of this class..."></textarea>
+      </div>
+ 
+      <hr/>
+ 
+      <!-- Step 2: Tags -->
+      <div class="form-section">
+        <span class="section-label">Tags (for the filter)</span>
+ 
+        <div class="tags-grid">
+          <div class="tag-chip"><input type="checkbox" id="tag-maths" name="tags" value="Mathématiques"/><label for="tag-maths">Mathématiques</label></div>
+          <div class="tag-chip"><input type="checkbox" id="tag-phys" name="tags" value="Physique"/><label for="tag-phys">Physique</label></div>
+          <div class="tag-chip"><input type="checkbox" id="tag-fr" name="tags" value="Français"/><label for="tag-fr">Français</label></div>
+          <div class="tag-chip"><input type="checkbox" id="tag-hist" name="tags" value="Histoire"/><label for="tag-hist">Histoire</label></div>
+          <div class="tag-chip"><input type="checkbox" id="tag-ang" name="tags" value="Anglais"/><label for="tag-ang">Anglais</label></div>
+          <div class="tag-chip"><input type="checkbox" id="tag-svt" name="tags" value="SVT"/><label for="tag-svt">SVT</label></div>
+          <div class="tag-chip"><input type="checkbox" id="tag-info" name="tags" value="Informatique"/><label for="tag-info">Informatique</label></div>
+        </div>
+ 
+        <div class="custom-tag-row">
+          <input type="text" id="custom-tag-input" placeholder="Add a personalized tag..." />
+          <button type="button" class="btn-add-tag" onclick="addCustomTag()">+ Add</button>
+        </div>
+        <div class="tags-grid" id="custom-tags-container"></div>
+      </div>
+ 
+      <hr/>
+ 
+      <!-- Step 3: Class Type -->
+      <div class="form-section">
+        <span class="section-label">Privacy</span>
+        <div class="radio-group">
+          <div class="radio-option">
+            <input type="radio" id="type-public" name="class-type" value="publique" checked/>
+            <label for="type-public"><i class="ri-earth-line"></i> Public</label>
+          </div>
+          <div class="radio-option">
+            <input type="radio" id="type-private" name="class-type" value="privée"/>
+            <label for="type-private"><i class="ri-lock-2-line"></i> Private</label>
+          </div>
+          <div class="radio-option">
+            <input type="radio" id="type-masked" name="class-type" value="masquée"/>
+            <label for="type-masked"><i class="ri-eye-off-line"></i> Masked</label>
+          </div>
+        </div>
+      </div>
+ 
+      <hr/>
+ 
+      <!-- Step 4: Study Subject 
+      <div class="form-section">
+        <span class="section-label">Sujet d'étude</span>
+        <div class="radio-group">
+          <div class="radio-option">
+            <input type="radio" id="subj-general" name="subject" value="Études générales" checked/>
+            <label for="subj-general"><span class="radio-icon">📚</span> Études générales</label>
+          </div>
+          <div class="radio-option">
+            <input type="radio" id="subj-exam" name="subject" value="Préparation aux examens"/>
+            <label for="subj-exam"><span class="radio-icon">✏️</span> Préparation aux examens</label>
+          </div>
+          <div class="radio-option">
+            <input type="radio" id="subj-hw" name="subject" value="Aide aux devoirs"/>
+            <label for="subj-hw"><span class="radio-icon">🏠</span> Aide aux devoirs</label>
+          </div>
+        </div>
+      </div>
+ 
+      <hr/>-->
+ 
+      <!-- Step 5: Permissions -->
+      <div class="form-section">
+        <span class="section-label">Autorisations</span>
+        <div class="permissions-grid">
+          <div class="perm-row">
+            <span class="perm-label"><i class="ri-folder-shield-2-line"></i> Who can share files ?</span>
+            <select class="perm-select" aria-label="Partage de fichiers">
+              <option>Tout le monde</option>
+              <option>Modérateurs</option>
+              <option>Administrateurs uniquement</option>
+            </select>
+          </div>
+          <div class="perm-row">
+            <span class="perm-label"><i class="ri-calendar-event-line"></i> Who can create study sessions ?</span>
+            <select class="perm-select" aria-label="Création de séances">
+              <option>Tout le monde</option>
+              <option>Modérateurs</option>
+              <option>Administrateurs uniquement</option>
+            </select>
+          </div>
+          <div class="perm-row">
+            <span class="perm-label"><i class="ri-group-line"></i> Who can invite other persons ?</span>
+            <select class="perm-select" aria-label="Invitations">
+              <option>Tout le monde</option>
+              <option>Modérateurs</option>
+              <option>Administrateurs uniquement</option>
+            </select>
+          </div>
+        </div>
+      </div>
+ 
+      <!-- Submit -->
+      <button type="button" class="btn-submit" onclick="handleSubmit()">
+        <svg width="18" height="18" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/>
+        </svg>
+        Créer la classe
+      </button>
+ 
+    </div>
+  </div>
+
+<footer>
+    <div class="footer-container">
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="https://omarmenu.xyz/copyright">Home</a></li>
+              <li><a href="https://omarmenu.xyz/our-cheats">About Us</a></li>
+              <li><a href="https://omarmenu.xyz/others-cheats">Contact Us</a></li>
+              
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Community</h3>
+            <ul>
+                <li><a href="https://omarmenu.xyz/about-us/">My Classes</a></li>
+                <li><a href="https://omarmenu.xyz/supported-games/">Join a Class</a></li>
+                <li><a href="https://omarmenu.xyz/supported-cheats/">Create a Class</a></li>
+
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Workspace</h3>
+            <ul>
+                <li><a href="https://omarmenu.xyz/join-the-team-&-get-paid/">Threads</a></li>
+                <li><a href="https://omarmenu.xyz/team-&-partners/">Saved Data</a></li>
+                <li><a href="https://omarmenu.xyz/submit-your-cheat/">Discussions</a></li>
+            </ul>
+        </div>
+        <div class="footer-column newsletter">
+          <h3>Contact Us</h3>
+            <div class="social-icons">
+                <a href="#"><i class="ri-youtube-fill"></i></a>
+                <a href="#"><i class="ri-instagram-fill"></i></a>
+                <a href="#"><i class="ri-twitter-x-fill"></i></a>
+            </div>
+            <div class="contact-info">
+                <p>Email: <span id="emailText" class="copy-button" onclick="copyToClipboard()">contact@roomy.com</span></p>
+                <span class="no-select" id="copyMessage">Copied!</span>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2026 roomy.com</p>
+        <div class="footer-links">
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+    </div>
+</footer>
+</body>
+
+<script src="/Javascript/nav.js"></script>
+<script src="/Javascript/scroll-up.js"></script>
+<script src="/Javascript/copy.js"></script>
+  <script>
+    let customTagCount = 0;
+ 
+    function addCustomTag() {
+      const input = document.getElementById('custom-tag-input');
+      const val = input.value.trim();
+      if (!val) return;
+ 
+      customTagCount++;
+      const id = 'custom-tag-' + customTagCount;
+      const container = document.getElementById('custom-tags-container');
+ 
+      const chip = document.createElement('div');
+      chip.className = 'tag-chip';
+      chip.innerHTML = `
+        <input type="checkbox" id="${id}" name="tags" value="${val}" checked/>
+        <label for="${id}">${val} ✎</label>
+      `;
+      container.appendChild(chip);
+      input.value = '';
+      input.focus();
+    }
+ 
+    document.getElementById('custom-tag-input').addEventListener('keydown', e => {
+      if (e.key === 'Enter') { e.preventDefault(); addCustomTag(); }
+    });
+ 
+    function handleSubmit() {
+      const name = document.getElementById('class-name').value.trim();
+      if (!name) {
+        document.getElementById('class-name').focus();
+        document.getElementById('class-name').style.borderColor = '#e05c5c';
+        setTimeout(() => document.getElementById('class-name').style.borderColor = '', 1500);
+        return;
+      }
+      alert('✅ Classe "' + name + '" créée avec succès !');
+    }
+  </script>
+</html>

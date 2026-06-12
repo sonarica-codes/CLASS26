@@ -1,0 +1,24 @@
+/* width */
+::-webkit-scrollbar {
+    width: 15px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+    background: #6ca34d4f;
+    border-radius: 0px;
+    margin-block: 0px;
+    cursor: pointer;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+    background: #56445d;
+    border-radius: 30px;
+    cursor: ns-resize;    border: #E9E9E9 SOLID 3px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+    background: var(--purple-color);
+}

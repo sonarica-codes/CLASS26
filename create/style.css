@@ -1,0 +1,245 @@
+    .card-create {
+      background: linear-gradient(180deg, #fff 0%, #ffffff00 100%);
+      border-radius: 20px;
+      /*box-shadow: 0 8px 40px rgba(60,60,120,0.13);*/
+      max-width: 1380px;    
+      width: 100%;
+      overflow: hidden;
+      margin: auto;
+      margin-block: 20px;
+    }
+ 
+    /* Header */
+    .card-header {
+      background: linear-gradient(135deg, var(--purple-color) 0%, #e2caff 100%);
+      padding: 1.8rem 2.2rem 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .header-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 2.5px solid #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .header-icon svg { color: #fff; }
+    .card-header h1 {
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: 0.01em;
+    }
+ 
+    /* Subtitle */
+    .subtitle {
+      background: #e2caff25;
+      padding: 0.75rem 2.2rem;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--purple-color);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      border-bottom: 2px solid #e0e2f0;
+    }
+ 
+    /* Body */
+    .card-body {
+      padding: 1.8rem 2.2rem 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+ 
+    /* Section */
+    .form-section { display: flex; flex-direction: column; gap: 0.55rem; }
+ 
+    label, .section-label {
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--purple-color);
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+    }
+ 
+    input[type="text"],
+    textarea,
+    select {
+      width: 100%;
+      border: 2px solid #d4d6ef;
+      border-radius: 10px;
+      padding: 0.65rem 0.9rem;
+      font-family: Secondary;
+      font-size: 0.97rem;
+      font-weight: lighter;
+      color: var(--purple-color);
+      background: #e2caff25;
+      transition: border-color 0.18s, box-shadow 0.18s;
+      outline: none;
+    }
+    input[type="text"]:focus,
+    textarea:focus,
+    select:focus {
+      border-color: #e2caff25;
+      box-shadow: 0 0 0 3px rgba(108,117,212,0.15);
+    }
+    textarea { resize: vertical; min-height: 80px; }
+ 
+    /* Tags */
+    .tags-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: 0.1rem;
+    }
+    .tag-chip {
+      position: relative;
+    }
+    .tag-chip input[type="checkbox"] {
+      position: absolute;
+      opacity: 0;
+      width: 0; height: 0;
+    }
+    .tag-chip label {
+      display: inline-block;
+      padding: 0.32rem 0.85rem;
+      border-radius: 20px;
+      border: 2px solid #d4d6ef;
+      background: #e2caff25;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--purple-color);
+      cursor: pointer;
+      text-transform: none;
+      letter-spacing: 0;
+      transition: background 0.15s, border-color 0.15s, color 0.15s;
+    }
+    .tag-chip input[type="checkbox"]:checked + label {
+      background: var(--purple-color);
+      border-color: #aa7cff42;
+      color: #fff;
+    }
+ 
+    .custom-tag-row {
+      display: flex;
+      gap: 0.5rem;
+      margin-top: 0.4rem;
+    }
+    .custom-tag-row input { flex: 1; }
+    .btn-add-tag {
+      background: var(--purple-color);
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      padding: 0 1rem;
+      font-family: 'Nunito', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s;
+    }
+    .btn-add-tag:hover { background: var(--purple-color); filter: brightness(1.1); }
+ 
+    /* Radio groups */
+    .radio-group {
+      display: flex;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+    }
+    .radio-option { position: relative; }
+    .radio-option input[type="radio"] {
+      position: absolute; opacity: 0; width: 0; height: 0;
+    }
+    .radio-option label {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.5rem 1.1rem;
+      border-radius: 10px;
+      border: 2px solid #d4d6ef;
+      background: #e2caff25;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--purple-color);
+      cursor: pointer;
+      text-transform: none;
+      letter-spacing: 0;
+      transition: background 0.15s, border-color 0.15s, color 0.15s;
+    }
+    .radio-option input[type="radio"]:checked + label {
+      background: var(--purple-color);
+      border-color: #aa7cff42;
+      color: #fff;
+    }
+    .radio-icon { font-size: 1rem; }
+ 
+    /* Permissions */
+    .permissions-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+    .perm-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #e2caff25;
+      border-radius: 10px;
+      padding: 0.55rem 0.9rem;
+      gap: 1rem;
+    }
+    .perm-label {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: #2d2f5e;
+      text-transform: none;
+      letter-spacing: 0;
+    }
+    .perm-select {
+      width: auto;
+      min-width: 130px;
+      padding: 0.35rem 0.7rem;
+      font-size: 0.85rem;
+      border-radius: 8px;
+    }
+ 
+    /* Divider */
+    hr {
+      border: none;
+      border-top: 2px solid #ecedf2;
+    }
+ 
+    /* Submit */
+    .btn-submit {
+      width: 100%;
+      background: linear-gradient(135deg, var(--purple-color) 0%, #e2caff 100%);
+      color: #fff;
+      border: none;
+      border-radius: 12px;
+      padding: 0.9rem;
+      font-family: 'Nunito', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 800;
+      cursor: pointer;
+      letter-spacing: 0.03em;
+      transition: opacity 0.18s, transform 0.12s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+    }
+    .btn-submit:hover { opacity: 0.92; transform: translateY(-1px); }
+    .btn-submit:active { transform: translateY(0); }
+ 
+    @media (max-width: 480px) {
+      .card-body { padding: 1.4rem 1.2rem 1.5rem; }
+      .card-header { padding: 1.3rem 1.2rem 1.2rem; }
+      .subtitle { padding: 0.65rem 1.2rem; }
+      .perm-row { flex-direction: column; align-items: flex-start; }
+      .perm-select { width: 100%; }
+    }

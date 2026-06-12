@@ -1,0 +1,14 @@
+.green::selection {
+  background: var(--green-color); /* The highlight background color */
+  color: white;      /* The text color when highlighted */
+}
+.purple::selection {
+  background: var(--purple-color); /* The highlight background color */
+  color: white;      /* The text color when highlighted */
+}
+.Hero_Logo, .nav {
+  user-select: none;
+}
+.Hero_Logo {
+    pointer-events: none;
+}

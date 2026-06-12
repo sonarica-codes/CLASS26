@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Class Feed</title>
+  <link rel="stylesheet" href="class-feed.css" />
+</head>
+<body>
+
+  <!-- =============================================
+       CLASS FEED COMPONENT
+       Drop this section anywhere on your page.
+       ============================================= -->
+  <section class="feed-section">
+    <p class="feed-label">Live now &amp; upcoming</p>
+
+    <div class="scroll-track">
+
+      <!-- Card 1 -->
+      <div class="class-card">
+        <!-- Replace the .card-img-placeholder div with an <img> tag for real images:
+             <img src="your-image.jpg" alt="UI Design class" class="card-img"> -->
+        <div class="card-img-placeholder" style="background: #E1F5EE;">🎨</div>
+        <div class="card-body">
+          <p class="card-title">Intro to UI Design: Color Theory &amp; Composition</p>
+          <div class="tags">
+            <span class="tag tag-teal">Design</span>
+            <span class="tag tag-purple">Beginner</span>
+          </div>
+          <button class="join-btn" onclick="handleJoin('ui-design-101')">Join class</button>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="class-card">
+        <div class="card-img-placeholder" style="background: #EEEDFE;">⚛️</div>
+        <div class="card-body">
+          <p class="card-title">React Fundamentals: Hooks &amp; State Management</p>
+          <div class="tags">
+            <span class="tag tag-purple">Frontend</span>
+            <span class="tag tag-blue">Live</span>
+          </div>
+          <button class="join-btn" onclick="handleJoin('react-fundamentals')">Join class</button>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="class-card">
+        <div class="card-img-placeholder" style="background: #FAEEDA;">📊</div>
+        <div class="card-body">
+          <p class="card-title">Data Analysis with Python &amp; Pandas</p>
+          <div class="tags">
+            <span class="tag tag-amber">Data</span>
+            <span class="tag tag-teal">Intermediate</span>
+          </div>
+          <button class="join-btn" onclick="handleJoin('python-pandas')">Join class</button>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="class-card">
+        <div class="card-img-placeholder" style="background: #FAECE7;">✍️</div>
+        <div class="card-body">
+          <p class="card-title">Technical Writing for Developers</p>
+          <div class="tags">
+            <span class="tag tag-coral">Writing</span>
+            <span class="tag tag-purple">Beginner</span>
+          </div>
+          <button class="join-btn" onclick="handleJoin('technical-writing')">Join class</button>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="class-card">
+        <div class="card-img-placeholder" style="background: #E6F1FB;">🔐</div>
+        <div class="card-body">
+          <p class="card-title">Web Security Essentials: Auth &amp; OWASP Top 10</p>
+          <div class="tags">
+            <span class="tag tag-blue">Security</span>
+            <span class="tag tag-amber">Advanced</span>
+          </div>
+          <button class="join-btn" onclick="handleJoin('web-security')">Join class</button>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="class-card">
+        <div class="card-img-placeholder" style="background: #EEEDFE;">🤖</div>
+        <div class="card-body">
+          <p class="card-title">Prompt Engineering for Developers</p>
+          <div class="tags">
+            <span class="tag tag-purple">AI</span>
+            <span class="tag tag-blue">Live</span>
+          </div>
+          <button class="join-btn" onclick="handleJoin('prompt-engineering')">Join class</button>
+        </div>
+      </div>
+
+      <!-- ── Add more cards here following the same structure ── -->
+
+    </div>
+  </section>
+  <!-- =============================================
+       END CLASS FEED COMPONENT
+       ============================================= -->
+
+  <script>
+    /**
+     * handleJoin(classId)
+     * Replace the body of this function with your own routing logic,
+     * e.g. window.location.href = `/classes/${classId}`;
+     */
+    function handleJoin(classId) {
+      alert(`Joining class: ${classId}`);
+    }
+  </script>
+
+</body>
+</html>
